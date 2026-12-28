@@ -1,16 +1,14 @@
-## Hi there 👋
+<p><a href="https://vasudevcodereaper.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hero-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hero-light.svg" width="100%" alt="Vasudev Varshney. A planet crosses a star, and the curve below dips as it blocks the light."></picture></a></p>
 
-<!--
-**VasudevCodeReaper/VasudevCodeReaper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+I build compilers, AI agents and simulations. Two-time hackathon finalist.<br>
+The dots are real NASA starlight. The dip is a planet, and my <a href="https://github.com/VasudevCodeReaper/ExoDetect">ExoDetect</a> picks it out.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="https://vasudevcodereaper.github.io"><b>Live portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/vasudev-varshney-444433316/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/Vasudev_Varshney/">LeetCode</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><a href="https://github.com/VasudevCodeReaper/hellplusplus"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hellplusplus-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hellplusplus-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/hellplusplus-light.svg" width="33.33%" align="top" alt="HELL++: a tensor language with its own compiler, shown learning XOR"></picture></a><a href="https://github.com/VasudevCodeReaper/Satellite_Sim"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/satellite-sim-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/satellite-sim-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/satellite-sim-light.svg" width="33.33%" align="top" alt="Satellite_Sim: scans orbits for collisions"></picture></a><a href="https://github.com/VasudevCodeReaper/Claim_Back_AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/claimback-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/claimback-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/claimback-light.svg" width="33.33%" align="top" alt="ClaimBack AI: turns a receipt into a refund claim"></picture></a><a href="https://github.com/VasudevCodeReaper/SonicBoom"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/sonicboom-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/sonicboom-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/sonicboom-light.svg" width="33.33%" align="top" alt="SonicBoom: sends text through the air as sound"></picture></a><a href="https://github.com/VasudevCodeReaper/mygit-CLI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/mygit-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/mygit-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/mygit-light.svg" width="33.33%" align="top" alt="mygit: git&#39;s core, rebuilt in 236 lines of C++"></picture></a><a href="https://leetcode.com/u/Vasudev_Varshney/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/leetcode-still.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/leetcode-dark.svg"><img src="https://raw.githubusercontent.com/VasudevCodeReaper/VasudevCodeReaper/main/assets/leetcode-light.svg" width="33.33%" align="top" alt="LeetCode: contest rating 2,184, Guardian, top 1.01% of rated players"></picture></a></p>
